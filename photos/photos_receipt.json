@@ -1,0 +1,70 @@
+{
+ "slug": "la-patrona-billiards-restaurant-wichita",
+ "biz": "La Patrona Billiards & Restaurant",
+ "detail_name": "La Patrona Billards & Restaurant LLC",
+ "matched_name": "La Patrona Billiards & Restaurant",
+ "matched_addr": "1940 S Oliver Ave, Wichita, KS 67218",
+ "fid": "0x87bae5b24f3577c5:0xd2b93d12fc06b309",
+ "source": "google-maps-listing + facebook-page-album (61594149831647)",
+ "harvested": "2026-12-07T13:38:46-0800",
+ "fb_album_harvested": "2026-12-07T13:5x-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "fb-2.jpg",
+   "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935418429_122142776499471661_1035815047723245232_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s1536x1536&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ad20&_nc_ohc=4UbVymk1VZ4Q7kNvwHptLF0&_nc_oc=AdpfbzUjN2G48BeqxAhRaYgyh84SxAWOBPPSTVVJF49ZZBKe7a-2AO28MkX5MkEMAUKePbMcN2FgU-RyRVULqknD&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=_0cUupLfix4Td8K4a44m4A&_nc_ss=7b3a8&oh=00_AQXbZ4plc6AtB5ekgjaHtsSMqcFdZYXK2gLGmOKrK-1sXQ&oe=6B1CF88A",
+   "bytes": 102228,
+   "w": 900,
+   "h": 900,
+   "sha256": "daca623f507bbb4b",
+   "alt": "Loaded fries with meat, crema and pico de gallo at La Patrona \u2014 pool tables in the background"
+  },
+  {
+   "file": "fb-4.jpg",
+   "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/932153733_122141681427471661_2750782198503950331_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s1536x1536&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ad20&_nc_ohc=WZ_fISVTwUcQ7kNvwFP_csh&_nc_oc=AdrMQ-eTTteXTzZ4od8GRGdOroj1YY4KlNA5sMBOBYN1-3i6FPMO7l0N63DhauVukTB4PxzwtGzn2zUOV2UfZrdl&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=_0cUupLfix4Td8K4a44m4A&_nc_ss=7b3a8&oh=00_AQU-IRrKIWNkpDxsab4_gxMmyDXBJBX0ltxhfCCRptQaIg&oe=6B1CF302",
+   "bytes": 100912,
+   "w": 900,
+   "h": 900,
+   "sha256": "346efb9c5b42d29a",
+   "alt": "Three tacos with salsa on the side in the La Patrona dining room"
+  },
+  {
+   "file": "fb-5.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/927998584_122140973571471661_8920539759761370456_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s1536x1536&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ad20&_nc_ohc=EnEay4fVj6IQ7kNvwHsz4AQ&_nc_oc=AdpDZsOE3xj__qyTw547v06AEd6TAssmrCli3ulLu1o7uJN4nytPT57XC0nhuDRQZzpHYHg-NF-Ea_lT9J0h_e2a&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=_0cUupLfix4Td8K4a44m4A&_nc_ss=7b3a8&oh=00_AQX3IGgGZFU8ZBJsKFkQMVNDRUi8yN6XkUxeSpGi0VVD8w&oe=6B1D0EDD",
+   "bytes": 117529,
+   "w": 900,
+   "h": 900,
+   "sha256": "c36e9a1740f20e40",
+   "alt": "Churros with ice cream and syrup at La Patrona"
+  },
+  {
+   "file": "fb-7.jpg",
+   "url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/931337164_122139744261471661_5137191068650442445_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s1536x1536&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ad20&_nc_ohc=-FVe3vuB2ZsQ7kNvwGvk3_A&_nc_oc=AdpuNmFluMG-RVPxs4rKEO4-yMcN_8VRP1WijvyB4z4ewg_KpsBFcsQlWFE63rtPjRcOPOxXBD5IvNyeH1i4eOBC&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=_0cUupLfix4Td8K4a44m4A&_nc_ss=7b3a8&oh=00_AQWwG5lGg2EtI6M70cZqbfe9ZLNPB-6udiy3_-30FbNLVQ&oe=6B1D0D34",
+   "bytes": 74269,
+   "w": 900,
+   "h": 900,
+   "sha256": "d73ba86b0b80e760",
+   "alt": "Open-faced tacos with salsa and squeeze bottles in the La Patrona dining room"
+  },
+  {
+   "file": "fb-1.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931869046_122143852521471661_3065411359126674837_n.jpg?stp=c0.168.1160.1160a_dst-jpg_tt6&cstp=mx1160x1160&ctp=s1160x1160&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ad20&_nc_ohc=_swzXVi4DL8Q7kNvwFSn6tG&_nc_oc=AdoOA-mceAcK0i-HhoXSeZcIdtH1yPhyz3zcsuHiI6RQ1sg0LeClDBSdjv09RG3lPoAipelshZ58AsEucRhiH9A7&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=_0cUupLfix4Td8K4a44m4A&_nc_ss=7b3a8&oh=00_AQXyqDh0R7ReHsoOGSn85HCF5eOYq1irGPbZwMN5o1p_TQ&oe=6B1D00C3",
+   "bytes": 101468,
+   "w": 900,
+   "h": 900,
+   "sha256": "469091c340083cb8",
+   "alt": "Three fried tacos with lettuce, cheese and meat on a black plate"
+  },
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpAr6kx5UMMuJuPlR16ascH3DB2eC2XndlziRAPgzenMM2GNdkakAH2XQ00ywRGPiTqR9X7l0xbDIrO7JrN7P5klpSTeDAs7UO72Ln_X1nj9TErPr96_jAs8B7MlFcFhRE-QFdBT0li1xO=w900-h675-p-k-no",
+   "bytes": 132677,
+   "w": 900,
+   "h": 675,
+   "sha256": "26c07b373b87cc5f",
+   "alt": "La Patrona Billiards & Restaurant logo \u2014 crowned 8-ball crest"
+  }
+ ],
+ "photos_available_on_listing": 1,
+ "vision_audit": "all 8 album photos checked 2026-12-07: zero other-business cells; fb-3/fb-6/fb-8 are branded graphics, excluded from gallery"
+}

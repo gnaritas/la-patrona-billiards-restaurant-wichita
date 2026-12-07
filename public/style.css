@@ -1,0 +1,131 @@
+/* La Patrona Billiards & Restaurant — Wichita KS. Felt green, cream, marigold, chili. Georgia display + system sans. */
+:root{
+  --felt:#14432f; --felt-deep:#0c2c1f; --felt-ink:#0a231a;
+  --cream:#f6efdf; --paper:#fbf7ec; --line:#e2d7bf;
+  --gold:#d99a2b; --gold-deep:#b57c17; --chili:#a94430;
+  --ink:#241f15; --ink-soft:#57503f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+img{max-width:100%}
+a{color:var(--felt)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--felt);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* header */
+.top{background:var(--felt-deep);color:var(--cream);border-bottom:3px solid var(--gold)}
+.topwrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{font:700 1.35rem/1.15 Georgia,"Times New Roman",serif;color:var(--cream);text-decoration:none;letter-spacing:.2px}
+.brand small{display:block;font:600 .68rem/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  text-transform:uppercase;letter-spacing:.14em;color:var(--gold);margin-top:3px}
+.top nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.top nav a{color:var(--cream);text-decoration:none;padding:7px 11px;border-radius:7px;font-size:.92rem}
+.top nav a:hover,.top nav a:focus{background:rgba(255,255,255,.12)}
+.top nav a.navcta{background:var(--gold);color:var(--felt-ink);font-weight:700}
+.top nav a.navcta:hover{background:#e8ad42}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--felt) 0%,var(--felt-deep) 78%);color:var(--cream);
+  padding:52px 0 40px;border-bottom:3px solid var(--gold)}
+.hero .rack{display:block;margin:0 auto 18px;opacity:.95}
+.hero h1{font:700 2.5rem/1.12 Georgia,"Times New Roman",serif;margin:0 0 10px;text-align:center;letter-spacing:.2px}
+.hero .tag{max-width:640px;margin:0 auto;text-align:center;font-size:1.06rem;color:#efe6cf}
+.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.98rem}
+.btn-gold{background:var(--gold);color:var(--felt-ink)}
+.btn-gold:hover{background:#e8ad42}
+.btn-ghost{border:2px solid rgba(246,239,223,.55);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--cream);background:rgba(255,255,255,.08)}
+.strip{background:var(--felt-ink);color:#e9dfc6}
+.strip .wrap{display:flex;gap:8px 26px;flex-wrap:wrap;justify-content:center;padding-top:11px;padding-bottom:11px;font-size:.9rem}
+.strip b{color:var(--gold);font-weight:700}
+
+/* sections */
+.sec{padding:44px 0}
+.sec.alt{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec h2{font:700 1.7rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 6px;color:var(--felt-ink)}
+.sec .lede{color:var(--ink-soft);max-width:720px;margin:0 0 22px}
+.sec.center h2,.sec.center .lede{margin-left:auto;margin-right:auto;text-align:center}
+.rule{width:64px;height:3px;background:var(--gold);border:0;margin:10px 0 20px}
+.center .rule{margin-left:auto;margin-right:auto}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 20px 18px;box-shadow:0 1px 0 rgba(36,31,21,.05)}
+.card h3{font:700 1.12rem/1.25 Georgia,"Times New Roman",serif;margin:0 0 4px;color:var(--felt)}
+.card .when{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 10px}
+.card ul{margin:0;padding-left:20px}
+.card li{margin:3px 0}
+.card p{margin:0 0 8px}
+.tagchip{display:inline-block;background:var(--cream);border:1px solid var(--line);border-radius:999px;
+  padding:3px 11px;font-size:.82rem;margin:3px 4px 0 0;color:var(--ink-soft)}
+
+/* hours table */
+.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.hours caption{caption-side:top;text-align:left;font:700 1.05rem Georgia,serif;color:var(--felt);padding:0 0 10px}
+.hours th,.hours td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:.95rem}
+.hours thead th{background:var(--felt);color:var(--cream);font-size:.8rem;text-transform:uppercase;letter-spacing:.09em}
+.hours tbody tr:last-child th,.hours tbody tr:last-child td{border-bottom:0}
+.hours td.close{color:var(--ink-soft)}
+
+/* map + contact */
+.mapbox{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.mapbox iframe{display:block;width:100%;height:340px;border:0}
+.contactgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+.factlist{list-style:none;margin:0;padding:0}
+.factlist li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:.97rem}
+.factlist li:last-child{border-bottom:0}
+.factlist b{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-deep);margin-bottom:2px}
+
+/* form */
+form.contact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+form.contact label{display:block;font-weight:700;font-size:.86rem;margin:14px 0 5px;color:var(--felt-ink)}
+form.contact label:first-of-type{margin-top:0}
+form.contact input,form.contact textarea{width:100%;padding:10px 12px;border:1px solid #cfc4ab;border-radius:8px;
+  font:inherit;background:var(--paper);color:var(--ink)}
+form.contact input:focus,form.contact textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+form.contact textarea{min-height:120px;resize:vertical}
+form.contact .req{color:var(--chili);font-weight:400}
+form.contact button{margin-top:16px;background:var(--felt);color:var(--cream);border:0;border-radius:9px;
+  padding:12px 22px;font-weight:700;font-size:1rem;cursor:pointer}
+form.contact button:hover{background:var(--felt-deep)}
+.formnote{font-size:.82rem;color:var(--ink-soft);margin-top:10px}
+
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:0}
+.faq summary{cursor:pointer;padding:13px 16px;font-weight:700;color:var(--felt-ink);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"+";display:inline-block;width:18px;color:var(--gold-deep);font-weight:700}
+.faq details[open] summary::before{content:"\2212"}
+.faq .a{padding:0 16px 14px 34px;color:var(--ink-soft);font-size:.95rem}
+
+/* page head + crumbs */
+.pagehead{background:var(--felt-deep);color:var(--cream);padding:34px 0;border-bottom:3px solid var(--gold)}
+.pagehead h1{font:700 2rem/1.15 Georgia,serif;margin:0 0 6px}
+.pagehead .sub{margin:0;color:#e9dfc6;max-width:700px}
+.crumbs{font-size:.8rem;color:var(--ink-soft);margin:14px 0 0}
+.crumbs a{color:var(--felt)}
+
+/* footer */
+.foot{background:var(--felt-ink);color:#ded3b8;margin-top:10px}
+.foot .wrap{padding-top:30px;padding-bottom:30px}
+.foot .fbrand{font:700 1.15rem Georgia,serif;color:var(--cream);margin:0 0 8px}
+.foot p{margin:0 0 6px;font-size:.92rem}
+.foot a{color:var(--gold)}
+.foot .fine{color:#b7ac90;font-size:.85rem}
+
+@media(max-width:860px){
+  .cards,.cards.two,.contactgrid{grid-template-columns:1fr}
+  .hero h1{font-size:1.9rem}
+  .topwrap{justify-content:center;text-align:center}
+}
+@media(max-width:480px){
+  .hero{padding:38px 0 30px}
+  .hero h1{font-size:1.62rem}
+  .sec{padding:34px 0}
+  .hours th,.hours td{padding:8px 10px;font-size:.88rem}
+}

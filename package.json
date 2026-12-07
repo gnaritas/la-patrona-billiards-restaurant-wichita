@@ -1,0 +1,9 @@
+{
+  "name": "la-patrona-billiards-restaurant-wichita",
+  "version": "1.0.0",
+  "private": true,
+  "description": "La Patrona Billiards & Restaurant — Mexican kitchen, 30+ pool tables, arcade & casino games, 1940 S Oliver Ave, Wichita, KS (websites lane)",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}

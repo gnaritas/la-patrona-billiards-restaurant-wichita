@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://la-patrona-billiards-restaurant-wichita-demo.up.railway.app/sitemap.xml
